@@ -17,8 +17,11 @@ while True:
       #  pass # 'pass' significa nulo, apenas temporário nesse caso
         titulo = input("Título: ")
         autor = input("Autor: ")
-        
+        ano = int(input("Ano de publicação: "))
 
+        livro = {"titulo": titulo, "autor": autor, "ano": ano}
+        acervo.append(livro) # O método .append() serve para guardar itens dentro de uma lista
+        print("Livro cadastrado com sucesso.")
     
 
     elif opcao =="2":
