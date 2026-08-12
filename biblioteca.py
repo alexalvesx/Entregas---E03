@@ -14,7 +14,12 @@ while True:
     # Gaveta de opções
     if opcao == "1":
     # Códico de Cadastro
-        pass # 'pass' significa nulo, apenas temporário nesse caso
+      #  pass # 'pass' significa nulo, apenas temporário nesse caso
+        titulo = input("Título: ")
+        autor = input("Autor: ")
+        
+
+    
 
     elif opcao =="2":
         pass
@@ -22,8 +27,13 @@ while True:
     elif opcao =="3":
         pass
 
-    elif opcao =="4":
-        pass
+    elif opcao =="0":
+        print("Encerrando programa!")
+        break #O 'break' que o laço 'while' e encerra o programa
+    else:
+        print("Opção válida! Digite novamente")
+     
+
     
     
 
